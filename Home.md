@@ -33,3 +33,7 @@ I struggled with my task of the paddles and did not electrify them, but I will d
 <br>
 <br> 
 Now I will show what I actually did for the paddles because I could not implement them properly. After failing, I just resorted to using the cardboard paddles that came with the original pinball machine. These paddles used a rubber band system where when the side paddle buttons are pushed in, the paddles push up to hit the pinball. Below is a picture of the cardboard paddles that I used with a little design on them. ![](https://github.com/apathybc/Project484/blob/main/IMG_2056.jpeg)
+<br>
+<br> 
+## Video Demonstration
+Here is a [link](https://www.youtube.com/shorts/9jrbsHquFu4) to our demo, where you can see the paddles in use!
