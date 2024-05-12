@@ -1,11 +1,11 @@
 # Pinball Paddles ECE484 
 
 ## Table of Contents 
-1. [Resources Used ](https://github.com/apathybc/Project484/wiki#:~:text=Pinball%20Paddles%20ECE484-,Resources%20Used,-Components%20of%20the)
-2. [Components of the Circuit](https://github.com/apathybc/Project484/wiki#:~:text=Resources%20Used-,Components%20of%20the%20Circuit,-Picture%20of%20the)
-3. [Picture of the Circuit ](https://github.com/apathybc/Project484/wiki#:~:text=of%20the%20Circuit-,Picture%20of%20the%20Circuit,-How%20it%20Works)
-4. [How it Works](https://github.com/apathybc/Project484/wiki#:~:text=of%20the%20Circuit-,How%20it%20Works,-Video%20Demonstration)
-5. [Video Demonstration ](https://github.com/apathybc/Project484/wiki#:~:text=How%20it%20Works-,Video%20Demonstration,-Add%20a%20custom)
+1. [Resources Used ](https://github.com/apathybc/Project484/wiki#resources-used)
+2. [Components of the Circuit](https://github.com/apathybc/Project484/wiki#components-of-the-circuit)
+3. [Picture of the Circuit ](https://github.com/apathybc/Project484/wiki#picture-of-the-circuit)
+4. [How it Works](https://github.com/apathybc/Project484/wiki#how-it-works)
+5. [Video Demonstration ](https://github.com/apathybc/Project484/wiki#video-demonstration)
 
 ## Resources Used 
 During my approach on trying to figure out how to properly use the solenoids, I did extensive research online. The best help I got was from this [video](https://www.youtube.com/watch?v=nwVRMU9grSI). This video demonstrated how to connect the solenoid to the breadboard and Arduino Uno. This video was very detrimental in my approach as not only did it show me how to do everything, but it also provided me with a list of the proper components that I needed to buy. 
