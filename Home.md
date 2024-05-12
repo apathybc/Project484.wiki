@@ -1,5 +1,12 @@
 # Pinball Paddles ECE484 
 
+## Table of Contents 
+1. [Resources Used ](https://github.com/apathybc/Project484/wiki#:~:text=Pinball%20Paddles%20ECE484-,Resources%20Used,-Components%20of%20the)
+2. [Components of the Circuit](https://github.com/apathybc/Project484/wiki#:~:text=Resources%20Used-,Components%20of%20the%20Circuit,-Picture%20of%20the)
+3. [Picture of the Circuit ](https://github.com/apathybc/Project484/wiki#:~:text=of%20the%20Circuit-,Picture%20of%20the%20Circuit,-How%20it%20Works)
+4. [How it Works](https://github.com/apathybc/Project484/wiki#:~:text=of%20the%20Circuit-,How%20it%20Works,-Video%20Demonstration)
+5. [Video Demonstration ](https://github.com/apathybc/Project484/wiki#:~:text=How%20it%20Works-,Video%20Demonstration,-Add%20a%20custom)
+
 ## Resources Used 
 During my approach on trying to figure out how to properly use the solenoids, I did extensive research online. The best help I got was from this [video](https://www.youtube.com/watch?v=nwVRMU9grSI). This video demonstrated how to connect the solenoid to the breadboard and Arduino Uno. This video was very detrimental in my approach as not only did it show me how to do everything, but it also provided me with a list of the proper components that I needed to buy. 
 
@@ -19,21 +26,18 @@ Two 12V/2A/20N [Solenoid ](https://www.amazon.com/Fielect-Solenoid-Electromagnet
 <br>
 <br>
 Arduino Uno [Rev3](https://www.amazon.com/Arduino-A000066-ARDUINO-UNO-R3/dp/B008GRTSV6/ref=sr_1_3?crid=2HZ20TS5P7E1C&dib=eyJ2IjoiMSJ9.XbKE6b0NGJdls38suMJhLXJd6g6Vup0nHHmmYI4Zo9rRaTJjfJhh9u9oYVUHTxDJdG8N9is8TTwxW20GIE8Lc82-QU1QOvlf-FHuWoHAXq2h5bPAeYHEq4SgaMmUzWoBPHg8MjN0MZKVPWdhkuQxHUtheCVWF9n5Lw_Q-911zFvUXHqaPKLRBYYRm5c8I3FXOuk8JRCsInUIPiveU0-aBrR34Vanez2Y3cWIrM4SaDo.2FHQkSG6sKcghQXxeWkQeK4d0tJNHP1nftRtmDtwrvs&dib_tag=se&keywords=Arduino+Uno&qid=1715530581&sprefix=arduino+uno+%2Caps%2C122&sr=8-3)
-<br>
-<br>
+
 ## Picture of the Circuit 
 Below is an image of how to setup the solenoid with the proper pins, the only missing component is our 12V power supply which connect on the cable jack of the Arduino and uses the the Vin port of the Arduino to deliver power to the solenoid.
 <br>
 <br>
 ![](https://github.com/apathybc/Project484/blob/main/IMG_1712.jpeg)
-<br>
-<br>
+
 ## How it Works 
 I struggled with my task of the paddles and did not electrify them, but I will describe the process of how to do so and show what I used instead. Essentially, after setting up the circuit, it is then time to attach it to the pinball machine. This is where I struggled and could not properly electrify them on the pinball machine. However, there are multiple ways you can do this below I have attached an image of a 3D printed solenoid holder that I found online. This holder works when solenoid is active (HIGH) it pushes the paddle upwards to hit the pinball. More information about this can be found [here.](https://fdproj.wordpress.com/2016/10/10/diy-pinball-solenoids/) ![](https://fdproj.files.wordpress.com/2016/04/arduino-pinball-solenoid-testing-no-text.jpg)
 <br>
 <br> 
 Now I will show what I actually did for the paddles because I could not implement them properly. After failing, I just resorted to using the cardboard paddles that came with the original pinball machine. These paddles used a rubber band system where when the side paddle buttons are pushed in, the paddles push up to hit the pinball. Below is a picture of the cardboard paddles that I used with a little design on them. ![](https://github.com/apathybc/Project484/blob/main/IMG_2056.jpeg)
-<br>
-<br> 
+
 ## Video Demonstration
 Here is a [link](https://www.youtube.com/shorts/9jrbsHquFu4) to our demo, where you can see the paddles in use!
